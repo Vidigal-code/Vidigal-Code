@@ -190,7 +190,7 @@
 <a href="https://yarnpkg.com/" target="_blank"><img align="center" alt="Vidigal-Yarn" height="50" width="50" src="https://yarnpkg.com/img/yarn-favicon.svg"></a>
 <a href="https://www.npmjs.com/" target="_blank"><img align="center" alt="Vidigal-NPM" height="50" width="50" src="https://static-production.npmjs.com/58a19602036db1daee0d7863c94673a4.png"></a>
 <a href="https://getcomposer.org/" target="_blank"><img align="center" alt="Vidigal-Composer" height="50" width="50" src="https://getcomposer.org/img/logo-composer-transparent5.png"></a>
-<a href="https://mvnrepository.com/" target="_blank"><img align="center" alt="Vidigal-Maven" height="50" width="50" src="https://mvnrepository.com/assets/images/e8a73ff26e5b1e3f20868111d80c5544-favicon.ico"></a>
+<a href="https://mvnrepository.com/" target="_blank"><img align="center" alt="Vidigal-Maven" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg"></a>
 <a href="https://gradle.org/" target="_blank"><img align="center" alt="Vidigal-Gradle" height="50" width="50" src="https://gradle.org/assets/icon/favicon.ico"></a>
 
 #
@@ -255,7 +255,7 @@
 ### [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fantasy+&size=30&pause=1000&color=2AA889&multiline=true&width=445&lines=Other+Tools%3A)](https://git.io/typing-svg)
 
 <a href="https://www.virtualbox.org/" target="_blank"><img align="center" alt="Vidigal-VirtualBox" height="50" width="50" src="https://www.virtualbox.org/favicon.ico"></a>
-<a href="https://www.navicat.com/en" target="_blank"><img align="https://www.navicat desir.com/images/Navicat_16_Premium_win_256x256.ico"></a>
+<a href="https://www.navicat.com/en" target="_blank"><img align="center" alt="Vidigal-Navicat" height="50" width="50" src="https://www.navicat.com/images/Navicat_16_Premium_win_256x256.ico"></a>
 <a href="https://www.heidisql.com/" target="_blank"><img align="center" alt="Vidigal-HeidiSQL" height="50" width="50" src="https://th.bing.com/th?id=OSAAS.0CD582020C5740D7C7784E3D5403053C&w=72&h=72&c=17&rs=1&o=6&pid=5.1"></a>
 
 </div>
